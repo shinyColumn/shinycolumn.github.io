@@ -430,8 +430,19 @@ a{transition:border-color .15s ease}
     snowEl.classList.toggle('on',v);
   }
   function festive(){
-    var k=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Seoul'}));
-    return k.getMonth()===11&&k.getDate()>=18;   // Dec 18 — Dec 31
+    var now = new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Seoul'}));
+    var year = now.getFullYear();
+    var m = now.getMonth() + 1;
+    var d = now.getDate();
+    if (m === 1 && d <= 6) return true;
+    var xmas = new Date(year, 11, 25);
+    var xmasDay = xmas.getDay();
+    var adventStart = new Date(year, 11, 25 - (xmasDay === 0 ? 7 : xmasDay) - 21);
+    var todayTime = new Date(year, m - 1, d).getTime();
+    if (m === 12 && todayTime >= adventStart.getTime()) {
+      return true;
+    }
+    return false;
   }
   if(!reduce&&festive()){
     setSnow(true);
