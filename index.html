@@ -133,7 +133,8 @@ footer{border-top:1px solid var(--faint);padding:3rem 0 3.4rem}
 .f,.xp,.work,.links li{transition:background-color .15s ease}
 .f:hover,.xp:hover,.work:hover,.links li:hover{background:rgba(255,255,255,.032)}
 a{transition:border-color .15s ease}
-#snow{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:20;display:none}
+#snow{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:20;display:none;
+  -webkit-user-select:none;user-select:none}
 #snow.on{display:block}
 #snow i{position:absolute;top:-8vh;font-style:normal;color:var(--mid);line-height:1;
   animation:fall linear infinite;will-change:transform}
