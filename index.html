@@ -111,8 +111,6 @@ section{padding:3rem 0;border-top:1px solid var(--faint)}
 
 /* footer */
 footer{border-top:1px solid var(--faint);padding:3rem 0 3.4rem}
-.cleared .hero,.cleared section{display:none}
-.cleared footer{border-top:0;padding-top:1.6rem}
 .links{display:flex;flex-wrap:wrap;gap:.2rem 1.4rem;margin:1rem -.6rem 1.4rem;padding:0;list-style:none}
 .links li{padding:.15rem .6rem;margin:0;border-radius:2px}
 .prompt{margin:1.6rem 0 0;color:var(--ink);font-size:17px;font-weight:500;display:flex;align-items:baseline;gap:0;cursor:text;max-width:100%}
@@ -170,7 +168,7 @@ a{transition:border-color .15s ease}
     </div>
 
     <h1 class="hi">Hello! I'm Joohyuk Ham, or <span class="hl">shinyColumn</span>.</h1>
-    <p class="lede">I'm studying information security at Soongsil University. Most of my work is in web and mobile security, and I've recently started learning about AI security.</p>
+    <p class="lede">I'm studying information security at Soongsil University, and my main research area is FIDO authentication. In Government24, I reported two vulnerabilities that together allowed takeover of any citizen's account and everything they can do with it. I also work across web and mobile, and recently started studying AI security.</p>
     <p class="lede mid">Feel free to contact me.</p>
 
     <ul class="links">
@@ -220,20 +218,21 @@ a{transition:border-color .15s ease}
     <div class="shead">
       <div>
         <h2 class="cmd"><span class="ps">joohyuk@shinycolumn:~$</span> ls -lt <span class="m">disclosures</span></h2>
-        <p class="out">total 15
+        <p class="out">total 16
 # sorted by date, newest first</p>
       </div>
     </div>
 
     <div class="vd">
-      <h3>Korea Communications Agency</h3>
-      <div class="f na"><span class="fid">Payment Amount Tampering</span><span class="yr">2026</span><span class="lvl">N/A</span></div>
+      <h3>Government24</h3>
+      <div class="f na"><span class="fid hl">2FA Bypass</span><span class="yr">2026</span><span class="lvl">N/A</span></div>
+      <div class="f crit"><span class="fid hl"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003328487#:~:text=%EC%9D%B8%EC%A6%9D%20%EC%9A%B0%ED%9A%8C%EB%A1%9C%20%EC%9D%B8%ED%95%9C%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EA%B3%84%EC%A0%95%20%ED%83%88%EC%B7%A8%20%EC%B7%A8%EC%95%BD%EC%A0%90&amp;text=authentication%20bypass%20vulnerability%20resulting%20in%20large%2Dscale%20account%20takeover">KVE-2025-0876</a></span><span class="yr">2025</span><span class="lvl">critical</span></div>
+      <div class="f high"><span class="fid"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003328487#:~:text=%EC%A4%91%EA%B0%84%EC%9E%90%20%EA%B3%B5%EA%B2%A9%EC%9D%84%20%ED%86%B5%ED%95%9C%20%EC%A0%84%EC%9E%90%EC%84%9C%EB%AA%85%20%ED%83%88%EC%B7%A8%20%EC%B7%A8%EC%95%BD%EC%A0%90&amp;text=man%2Din%2Dthe%2Dmiddle%20attack%20leading%20to%20the%20theft%20of%20electronic%20signatures">KVE-2025-0352</a></span><span class="yr">2025</span><span class="lvl">high</span></div>
     </div>
 
     <div class="vd">
-      <h3>Government24</h3>
-      <div class="f crit"><span class="fid hl"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003328487#:~:text=%EC%9D%B8%EC%A6%9D%20%EC%9A%B0%ED%9A%8C%EB%A1%9C%20%EC%9D%B8%ED%95%9C%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EA%B3%84%EC%A0%95%20%ED%83%88%EC%B7%A8%20%EC%B7%A8%EC%95%BD%EC%A0%90&amp;text=authentication%20bypass%20vulnerability%20resulting%20in%20large%2Dscale%20account%20takeover">KVE-2025-0876</a></span><span class="yr">2025</span><span class="lvl">critical</span></div>
-      <div class="f high"><span class="fid"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003328487#:~:text=%EC%A4%91%EA%B0%84%EC%9E%90%20%EA%B3%B5%EA%B2%A9%EC%9D%84%20%ED%86%B5%ED%95%9C%20%EC%A0%84%EC%9E%90%EC%84%9C%EB%AA%85%20%ED%83%88%EC%B7%A8%20%EC%B7%A8%EC%95%BD%EC%A0%90&amp;text=man%2Din%2Dthe%2Dmiddle%20attack%20leading%20to%20the%20theft%20of%20electronic%20signatures">KVE-2025-0352</a></span><span class="yr">2025</span><span class="lvl">high</span></div>
+      <h3>Korea Communications Agency</h3>
+      <div class="f na"><span class="fid">Payment Amount Tampering</span><span class="yr">2026</span><span class="lvl">N/A</span></div>
     </div>
 
     <div class="vd">
@@ -421,12 +420,15 @@ a{transition:border-color .15s ease}
     // weighted: mostly fine specks, a few stars, rarely a plus
     var ch=['.','.','.','.','\u00b7','\u00b7','\u00b7','\u00b7','*','*','+'];
     for(var i=0;i<44;i++){
-      var f=document.createElement('i');
-      f.textContent=ch[(Math.random()*ch.length)|0];
+      var f=document.createElement('i'),
+          g=ch[(Math.random()*ch.length)|0],
+          // a period draws far smaller than a star at the same font-size
+          scale=g==='.'?1.6:(g==='\u00b7'?1.4:1);
+      f.textContent=g;
       f.style.left=(Math.random()*100)+'vw';
       f.style.setProperty('--dx',((Math.random()*90)-45)+'px');
-      f.style.fontSize=(10+Math.random()*7).toFixed(1)+'px';
-      f.style.opacity=(0.18+Math.random()*0.32).toFixed(2);
+      f.style.fontSize=((10+Math.random()*7)*scale).toFixed(1)+'px';
+      f.style.opacity=(0.34+Math.random()*0.38).toFixed(2);
       f.style.animationDuration=(8+Math.random()*10).toFixed(1)+'s';
       f.style.animationDelay=(-Math.random()*18).toFixed(1)+'s';
       snowEl.appendChild(f);
@@ -469,7 +471,7 @@ a{transition:border-color .15s ease}
   var inp=document.getElementById('inp'),log=document.getElementById('log'),
       pr=document.querySelector('.prompt'),hist=[],hi=0;
   var T={
-    help:"whoami \u00b7 last \u00b7 ls \u00b7 pwd \u00b7 date \u00b7 clear \u00b7 reset \u00b7 su",
+    help:"whoami \u00b7 last \u00b7 ls \u00b7 pwd \u00b7 date \u00b7 clear \u00b7 su",
     ls:"disclosures  projects",
     "ls -l":"drwxr-xr-x  disclosures\ndrwxr-xr-x  projects",
     pwd:"/home/joohyuk"
@@ -558,12 +560,7 @@ a{transition:border-color .15s ease}
     var raw=inp.value.trim(),k=raw.replace(/\s+/g,' ').toLowerCase();
     if(!k)return;
     hist.push(raw);hi=hist.length;inp.value='';fit();
-    if(k==='clear'){log.innerHTML='';document.documentElement.classList.add('cleared');window.scrollTo(0,0);return;}
-    if(k==='reset'){
-      log.innerHTML='';document.documentElement.classList.remove('cleared');
-      [].slice.call(document.querySelectorAll('.reveal')).forEach(function(x){x.classList.add('in');});
-      return;
-    }
+    if(k==='clear'){log.innerHTML='';return;}
     var res=entry(raw);
     if(k==='su'||k==='su -'||k==='su root'||k==='sudo su'||k==='sudo -i'){setRoot(!root);return;}
     if(k==='su joohyuk'){setRoot(false);return;}
