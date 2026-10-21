@@ -27,8 +27,8 @@
   --crit:#e0655c;
   --high:#d69553;
   --med:#c9ae42;
-  --low:#7fb083;
-  --na:#9a9d98;
+  --low:#8d9a62;
+  --na:#8a8d88;
   --live:#68ddaf;
   --mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
 }
@@ -91,6 +91,8 @@ section{padding:3rem 0;border-top:1px solid var(--faint)}
 .vd h3{margin:0 0 .45rem;font-size:15.5px;font-weight:600;letter-spacing:-.01em;display:flex;flex-wrap:wrap;gap:0 1.2ch;align-items:baseline}
 .f{display:grid;grid-template-columns:1fr auto auto;gap:0 1.1rem;align-items:baseline;padding:.28rem .6rem;margin:0 -.6rem;border-radius:2px}
 .fid{font-size:14px;min-width:0}
+.ty{color:var(--dim);font-size:12.5px;margin-left:1.5ch;display:inline-block}
+.fid.hl .ty{color:color-mix(in srgb,var(--ok) 30%,var(--dim))}
 .yr{color:var(--dim);font-size:12.5px}
 .lvl{font-size:10.5px;font-weight:600;text-transform:uppercase;letter-spacing:.03em;
   color:var(--bg);background:var(--na);padding:.04rem .55ch;border-radius:2px;
@@ -227,8 +229,8 @@ a{transition:border-color .15s ease}
     <div class="vd">
       <h3>Government24</h3>
       <div class="f na"><span class="fid hl">2FA Bypass</span><span class="yr">2026</span><span class="lvl">N/A</span></div>
-      <div class="f crit"><span class="fid hl"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003328487#:~:text=%EC%9D%B8%EC%A6%9D%20%EC%9A%B0%ED%9A%8C%EB%A1%9C%20%EC%9D%B8%ED%95%9C%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EA%B3%84%EC%A0%95%20%ED%83%88%EC%B7%A8%20%EC%B7%A8%EC%95%BD%EC%A0%90&amp;text=authentication%20bypass%20vulnerability%20resulting%20in%20large%2Dscale%20account%20takeover">KVE-2025-0876</a></span><span class="yr">2025</span><span class="lvl">critical</span></div>
-      <div class="f high"><span class="fid"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003328487#:~:text=%EC%A4%91%EA%B0%84%EC%9E%90%20%EA%B3%B5%EA%B2%A9%EC%9D%84%20%ED%86%B5%ED%95%9C%20%EC%A0%84%EC%9E%90%EC%84%9C%EB%AA%85%20%ED%83%88%EC%B7%A8%20%EC%B7%A8%EC%95%BD%EC%A0%90&amp;text=man%2Din%2Dthe%2Dmiddle%20attack%20leading%20to%20the%20theft%20of%20electronic%20signatures">KVE-2025-0352</a></span><span class="yr">2025</span><span class="lvl">high</span></div>
+      <div class="f crit"><span class="fid hl"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003328487#:~:text=%EC%9D%B8%EC%A6%9D%20%EC%9A%B0%ED%9A%8C%EB%A1%9C%20%EC%9D%B8%ED%95%9C%20%EB%8C%80%EA%B7%9C%EB%AA%A8%20%EA%B3%84%EC%A0%95%20%ED%83%88%EC%B7%A8%20%EC%B7%A8%EC%95%BD%EC%A0%90&amp;text=authentication%20bypass%20vulnerability%20resulting%20in%20large%2Dscale%20account%20takeover">KVE-2025-0876</a> <span class="ty">0-click Account Takeover</span></span><span class="yr">2025</span><span class="lvl">critical</span></div>
+      <div class="f high"><span class="fid"><a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003328487#:~:text=%EC%A4%91%EA%B0%84%EC%9E%90%20%EA%B3%B5%EA%B2%A9%EC%9D%84%20%ED%86%B5%ED%95%9C%20%EC%A0%84%EC%9E%90%EC%84%9C%EB%AA%85%20%ED%83%88%EC%B7%A8%20%EC%B7%A8%EC%95%BD%EC%A0%90&amp;text=man%2Din%2Dthe%2Dmiddle%20attack%20leading%20to%20the%20theft%20of%20electronic%20signatures">KVE-2025-0352</a> <span class="ty">Rogue Device Registration via MITM</span></span><span class="yr">2025</span><span class="lvl">high</span></div>
     </div>
 
     <div class="vd">
@@ -238,7 +240,7 @@ a{transition:border-color .15s ease}
 
     <div class="vd">
       <h3>DoveRunner</h3>
-      <div class="f med"><span class="fid">KVE-2025-0763</span><span class="yr">2025</span><span class="lvl">medium</span></div>
+      <div class="f med"><span class="fid">KVE-2025-0763 <span class="ty">Hardcoded AWS Credentials</span></span><span class="yr">2025</span><span class="lvl">medium</span></div>
     </div>
 
     <div class="vd">
@@ -255,17 +257,17 @@ a{transition:border-color .15s ease}
 
     <div class="vd">
       <h3>Reolink</h3>
-      <div class="f med"><span class="fid"><a href="https://github.com/shinyColumn/CVE-2025-56799">CVE-2025-56799</a></span><span class="yr">2025</span><span class="lvl">medium</span></div>
-      <div class="f med"><span class="fid"><a href="https://github.com/shinyColumn/CVE-2025-56800">CVE-2025-56800</a></span><span class="yr">2025</span><span class="lvl">medium</span></div>
-      <div class="f med"><span class="fid"><a href="https://github.com/shinyColumn/CVE-2025-56801">CVE-2025-56801</a></span><span class="yr">2025</span><span class="lvl">medium</span></div>
-      <div class="f med"><span class="fid"><a href="https://github.com/shinyColumn/CVE-2025-56802">CVE-2025-56802</a></span><span class="yr">2025</span><span class="lvl">medium</span></div>
+      <div class="f med"><span class="fid"><a href="https://github.com/shinyColumn/CVE-2025-56799">CVE-2025-56799</a> <span class="ty">Local OS Command Injection</span></span><span class="yr">2025</span><span class="lvl">medium</span></div>
+      <div class="f med"><span class="fid"><a href="https://github.com/shinyColumn/CVE-2025-56800">CVE-2025-56800</a> <span class="ty">Local Authentication Bypass</span></span><span class="yr">2025</span><span class="lvl">medium</span></div>
+      <div class="f med"><span class="fid"><a href="https://github.com/shinyColumn/CVE-2025-56801">CVE-2025-56801</a> <span class="ty">Hardcoded AES-CFB IV</span></span><span class="yr">2025</span><span class="lvl">medium</span></div>
+      <div class="f med"><span class="fid"><a href="https://github.com/shinyColumn/CVE-2025-56802">CVE-2025-56802</a> <span class="ty">Hardcoded AES-CFB Key</span></span><span class="yr">2025</span><span class="lvl">medium</span></div>
     </div>
 
     <div class="vd">
       <h3>AVTECH</h3>
-      <div class="f crit"><span class="fid"><a href="https://github.com/shinyColumn/CVE-2025-46408">CVE-2025-46408</a></span><span class="yr">2025</span><span class="lvl">critical</span></div>
-      <div class="f high"><span class="fid"><a href="https://github.com/shinyColumn/CVE-2025-50110">CVE-2025-50110</a></span><span class="yr">2025</span><span class="lvl">high</span></div>
-      <div class="f high"><span class="fid"><a href="https://github.com/shinyColumn/CVE-2025-50944">CVE-2025-50944</a></span><span class="yr">2025</span><span class="lvl">high</span></div>
+      <div class="f crit"><span class="fid"><a href="https://github.com/shinyColumn/CVE-2025-46408">CVE-2025-46408</a> <span class="ty">Disabled Hostname Verification</span></span><span class="yr">2025</span><span class="lvl">critical</span></div>
+      <div class="f high"><span class="fid"><a href="https://github.com/shinyColumn/CVE-2025-50110">CVE-2025-50110</a> <span class="ty">Cleartext Transmission of Credentials</span></span><span class="yr">2025</span><span class="lvl">high</span></div>
+      <div class="f high"><span class="fid"><a href="https://github.com/shinyColumn/CVE-2025-50944">CVE-2025-50944</a> <span class="ty">TLS Chain Validation Bypass</span></span><span class="yr">2025</span><span class="lvl">high</span></div>
     </div>
 
   </section>
@@ -282,7 +284,7 @@ a{transition:border-color .15s ease}
     <article class="work featured">
       <h3>Classification of Implementation-Level Security Vulnerabilities in FIDO Authentication Systems and Design Guidelines Based on Real-World Case Analysis</h3>
       <p class="kr" lang="ko">FIDO 인증 체계의 구현상 보안 취약점의 분류와 실제 사례 분석을 통한 설계 가이드라인 제시</p>
-      <p>FIDO holds up as a protocol, but falls over in how it is shipped. This paper bridges the gap between theoretical FIDO security and real-world deployment. By analyzing the 0-click mass account takeover and the authentication signature leak via MITM discovered in Government24, we deliver a practical FIDO security checklist for production environments.</p>
+      <p>FIDO holds up as a protocol, but falls over in how it is shipped. This paper bridges the gap between theoretical FIDO security and real-world deployment. By analyzing the 0-click mass account takeover and the rogue device registration via MITM discovered in Government24, we deliver a practical FIDO security checklist for production environments.</p>
       <p class="role dim">full paper · Joohyuk Ham<sup>†</sup>, Haehyun Cho<sup>‡</sup> · JKIISC 2026 · <a href="https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003328487">kci.go.kr</a></p>
     </article>
 
